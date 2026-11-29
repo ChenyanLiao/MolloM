@@ -22,9 +22,9 @@ Prepare structures, run docking, screen candidates in rounds and analyse GROMACS
 | 平台 / Platform | 安装包 / Installer | 发布状态 / Release status |
 | --- | --- | --- |
 | **macOS 14+ · Apple Silicon** | **[0.309.0 DMG](https://github.com/ChenyanLiao/MolloM/releases/download/v0.309.0/MolloM_0.309.0_macOS_arm64.dmg)** | 正式版，Developer ID 签名及 Apple 公证。 / Stable, signed and notarized. |
-| **Windows 10 / 11 · x64** | **[0.308.0 EXE](https://github.com/ChenyanLiao/MolloM/releases/download/v0.308.0-preview-74b07473b/MolloM_0.308.0_Windows_x64_Preview_Setup.exe)** | 未签名开发者预览，真机待验。 / Unsigned developer preview, physical PC testing pending. |
+| **Windows 10 / 11 · x64** | **[0.309.0 EXE](https://github.com/ChenyanLiao/MolloM/releases/download/v0.309.0/MolloM_0.309.0_Windows_x64_Preview_Setup.exe)** | 未签名开发者预览，真机待验。 / Unsigned developer preview, physical PC testing pending. |
 
-[Mac 0.309.0 版本说明 / Mac release notes](https://github.com/ChenyanLiao/MolloM/releases/tag/v0.309.0) · [Windows 预览说明 / Windows preview notes](https://github.com/ChenyanLiao/MolloM/releases/tag/v0.308.0-preview-74b07473b)
+[Mac 0.309.0 版本说明 / Mac release notes](https://github.com/ChenyanLiao/MolloM/releases/tag/v0.309.0) · [Windows 旧版预览 / Previous Windows preview](https://github.com/ChenyanLiao/MolloM/releases/tag/v0.308.0-preview-74b07473b)
 
 Mac **0.309.0** 修复 Kimi Code 模型验证误报。从 0.308.1 的「设置 → 关于」发起更新，应用下载并验签后手动替换再重开。公开安装包已在 Mac 隔离工作区验证恢复原项目、任务、已保存草稿和日志。
 
