@@ -37,7 +37,7 @@ Mac **0.309.0** fixes a false negative when verifying Kimi Code. Start from **Se
 | **本机、SSH 与任务监控** | Check available tools and CPU/GPU resources. Follow local, Slurm or PBS tasks, logs and results. |
 | **批量对接与多轮筛选** | Prepare inputs, inspect the 3D box, use Vina or GNINA, carry selected candidates into another round, retry failed items and resume supported exports. |
 | **GROMACS 与轨迹分析** | Import a system or reconnect an existing run, review settings and checkpoints, then inspect RMSD, radius of gyration and supported trajectory exports. |
-| **AI 助手与 MCP** | Configure a model and review context before sending it. MCP clients can read authorized task data. Actions that make changes require confirmation. |
+| **AI Agent 与 MCP** | Configure a model and review context before sending it. MCP clients can read authorized task data. Actions that make changes require confirmation. |
 
 <details>
 <summary>界面截图 / Workbench screenshot</summary>
