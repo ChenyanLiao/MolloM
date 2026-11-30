@@ -25,7 +25,7 @@ MolloM brings structure preparation, local and SSH jobs, candidate screening and
 | 平台 / Platform | 下载 / Download | 验收状态 / Status |
 | --- | --- | --- |
 | **macOS · Apple Silicon** | [DMG](https://github.com/ChenyanLiao/MolloM/releases/download/v0.309.0/MolloM_0.309.0_macOS_arm64.dmg) | 正式版，已签名并公证 / Stable, signed and notarized |
-| **macOS · Intel** | [查看发行页 / Release page](https://github.com/ChenyanLiao/MolloM/releases/tag/v0.309.0) | 应用已公证，DMG 公证处理中 / App notarized, disk image notarization in progress |
+| **macOS · Intel** | [DMG](https://github.com/ChenyanLiao/MolloM/releases/download/v0.309.0/MolloM_0.309.0_macOS_x64_Preview.dmg) | 已公证的预览，Intel 真机待验 / Notarized preview, physical Intel Mac testing pending |
 | **Windows · x64** | [EXE](https://github.com/ChenyanLiao/MolloM/releases/download/v0.309.0/MolloM_0.309.0_Windows_x64_Preview_Setup.exe) | 未签名预览，真机待验 / Unsigned preview, physical PC testing pending |
 | **Linux · x64** | [AppImage](https://github.com/ChenyanLiao/MolloM/releases/download/v0.309.0/MolloM_0.309.0_Linux_x64_Preview.AppImage) · [DEB](https://github.com/ChenyanLiao/MolloM/releases/download/v0.309.0/MolloM_0.309.0_Linux_x64_Preview.deb) | 预览，桌面待验 / Preview, Linux desktop testing pending |
 
