@@ -1,52 +1,60 @@
 <p align="center">
-  <img src="assets/mollom.webp" alt="MolloM blue ribbon mark" width="560">
+  <img src="assets/mollom.webp" alt="MolloM" width="260">
 </p>
 
 <h1 align="center">MolloM</h1>
 <p align="center"><strong>分子计算工作台 · Molecular computing workbench</strong></p>
 <p align="center">
   <a href="#download">下载 / Download</a> ·
-  <a href="https://liaochenyan.com/zh/apps/MolloM/">官网 / 中文</a> ·
-  <a href="https://liaochenyan.com/en/apps/MolloM/">Product site / English</a> ·
-  <a href="#manuals">多语言手册 / Manuals</a>
+  <a href="https://liaochenyan.com/zh/apps/MolloM/">中文官网</a> ·
+  <a href="https://liaochenyan.com/en/apps/MolloM/">English site</a> ·
+  <a href="#quick-start">快速开始 / Quick start</a> ·
+  <a href="#manuals">手册 / Guides</a>
 </p>
 
-MolloM 把结构准备、分子对接、多轮筛选和 GROMACS 分析放进同一个桌面项目。可以在本机或授权的 SSH 服务器上使用已有计算工具，并保留参数、任务日志和候选来源。
+MolloM 是一个分子计算工作台。用同一个项目准备结构、管理本机或 SSH 任务、筛选候选并分析 GROMACS 轨迹。任务参数、日志和结果来源随项目保留。
 
-Prepare structures, run docking, screen candidates in rounds and analyse GROMACS trajectories in one desktop project. Use supported engines locally or over SSH and keep parameters, logs and candidate provenance with the project.
+MolloM brings structure preparation, local and SSH jobs, candidate screening and GROMACS trajectory analysis into one workbench. Keep the parameters, logs and provenance with the project.
 
 <a id="download"></a>
 
 ## 下载 / Download
 
-| 平台 / Platform | 安装包 / Installer | 发布状态 / Release status |
+**[MolloM 0.309.0](https://github.com/ChenyanLiao/MolloM/releases/tag/v0.309.0)**
+
+| 平台 / Platform | 下载 / Download | 验收状态 / Status |
 | --- | --- | --- |
-| **macOS 14+ · Apple Silicon** | **[0.309.0 DMG](https://github.com/ChenyanLiao/MolloM/releases/download/v0.309.0/MolloM_0.309.0_macOS_arm64.dmg)** | 正式版，Developer ID 签名及 Apple 公证。 / Stable, signed and notarized. |
-| **Windows 10 / 11 · x64** | **[0.309.0 EXE](https://github.com/ChenyanLiao/MolloM/releases/download/v0.309.0/MolloM_0.309.0_Windows_x64_Preview_Setup.exe)** | 未签名开发者预览，真机待验。 / Unsigned developer preview, physical PC testing pending. |
+| **macOS · Apple Silicon** | [DMG](https://github.com/ChenyanLiao/MolloM/releases/download/v0.309.0/MolloM_0.309.0_macOS_arm64.dmg) | 正式版，已签名并公证 / Stable, signed and notarized |
+| **macOS · Intel** | [查看发行页 / Release page](https://github.com/ChenyanLiao/MolloM/releases/tag/v0.309.0) | 应用已公证，DMG 公证处理中 / App notarized, disk image notarization in progress |
+| **Windows · x64** | [EXE](https://github.com/ChenyanLiao/MolloM/releases/download/v0.309.0/MolloM_0.309.0_Windows_x64_Preview_Setup.exe) | 未签名预览，真机待验 / Unsigned preview, physical PC testing pending |
+| **Linux · x64** | [AppImage](https://github.com/ChenyanLiao/MolloM/releases/download/v0.309.0/MolloM_0.309.0_Linux_x64_Preview.AppImage) · [DEB](https://github.com/ChenyanLiao/MolloM/releases/download/v0.309.0/MolloM_0.309.0_Linux_x64_Preview.deb) | 预览，桌面待验 / Preview, Linux desktop testing pending |
 
-[Mac 0.309.0 版本说明 / Mac release notes](https://github.com/ChenyanLiao/MolloM/releases/tag/v0.309.0) · [Windows 旧版预览 / Previous Windows preview](https://github.com/ChenyanLiao/MolloM/releases/tag/v0.308.0-preview-74b07473b)
+Apple Silicon 正式版需要 macOS 14 或更新版本。Intel 预览已用 Rosetta 验证启动。Linux 两种预览包已在原生 x64 上验证内置运行环境。
 
-Mac **0.309.0** 修复 Kimi Code 模型验证误报。从 0.308.1 的「设置 → 关于」发起更新，应用下载并验签后手动替换再重开。公开安装包已在 Mac 隔离工作区验证恢复原项目、任务、已保存草稿和日志。
+Apple silicon requires macOS 14 or later. The Intel preview launched under Rosetta. Both Linux previews passed bundled runtime checks on native x64.
 
-Mac **0.309.0** fixes a false negative when verifying Kimi Code. Start from **Settings → About** in 0.308.1, then replace the app manually after download and verification. An isolated upgrade with the public packages recovered the project, task, saved draft and logs.
+<a id="quick-start"></a>
+
+## 快速开始 / Quick start
+
+1. **选择安装包 / Choose a package.** Mac 请核对 Apple Silicon 或 Intel。Linux 可给 AppImage 加执行权限后运行，或在兼容的 Debian 系桌面安装 DEB。 / On Mac, check the chip type. On Linux, make the AppImage executable or install the DEB on a compatible Debian-based desktop.
+2. **连接计算环境 / Set up the compute target.** 在「计算环境与软件中心」选择本机或 SSH，检查所需计算程序和可用资源。 / In Compute Environment & Software Center, choose local or SSH and check your tools and resources.
+3. **从小项目开始 / Start small.** 先用一个受体和少量配体验证设置、日志和结果；已有轨迹可直接进入分析。 / Verify settings, logs and results with a small docking project, or open an existing trajectory for analysis.
+
+**Apple Silicon 0.308.1 → 0.309.0** · 在「设置 → 关于」检查更新，下载并验签后手动替换应用，再重新打开。 / Check for updates in **Settings → About**, then replace and reopen the app after verification. The isolated public upgrade restored the project, task, saved draft and logs.
 
 ## 工作流 / Workflows
 
-| 工作流 | What you can do |
+| 模块 / Area | 功能 / What you can do |
 | --- | --- |
-| **本机、SSH 与任务监控** | Check available tools and CPU/GPU resources. Follow local, Slurm or PBS tasks, logs and results. |
-| **批量对接与多轮筛选** | Prepare inputs, inspect the 3D box, use Vina or GNINA, carry selected candidates into another round, retry failed items and resume supported exports. |
-| **GROMACS 与轨迹分析** | Import a system or reconnect an existing run, review settings and checkpoints, then inspect RMSD, radius of gyration and supported trajectory exports. |
-| **AI Agent 与 MCP** | Configure a model and review context before sending it. MCP clients can read authorized task data. Actions that make changes require confirmation. |
+| **计算与监控 / Compute and monitoring** | 核对 CPU、GPU 和软件环境，查看 Slurm 或 PBS 任务及日志。 / Check CPU, GPU and software availability, then follow Slurm or PBS jobs and logs. |
+| **对接与筛选 / Docking and screening** | 检查三维搜索盒，运行 Vina 或 GNINA，筛选候选并建立下一轮。 / Review the 3D box, use Vina or GNINA and carry selected candidates into another round. |
+| **GROMACS 与分析 / GROMACS and analysis** | 导入已有体系或接回旧任务，查看 RMSD、回转半径及轨迹。 / Import a system or reconnect a run and inspect RMSD, radius of gyration and trajectories. |
+| **AI Agent 与 MCP / AI Agent and MCP** | 预览将要发送的任务上下文，按授权读取结果，执行变更前确认。 / Review task context before sending it, read authorized results and confirm actions that make changes. |
 
-<details>
-<summary>界面截图 / Workbench screenshot</summary>
+<p align="center"><img src="assets/workbench.webp" alt="MolloM desktop docking parameters with demo settings" width="840"></p>
 
-<img src="assets/workbench.webp" alt="MolloM desktop docking parameter page using demo settings" width="840">
-
-示例配置及模拟任务。 / Demo settings and simulated task data.
-
-</details>
+<sub>示例配置及模拟任务。 / Demo settings and simulated task data.</sub>
 
 本地功能可在无云账号的情况下使用。移动端仍在开发，局域网配对和部分监控已验证，外网及系统推送待验。计算工具和部分功能取决于目标环境。
 
