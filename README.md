@@ -20,14 +20,14 @@ MolloM brings structure preparation, local and SSH jobs, candidate screening and
 
 ## 下载 / Download
 
-**[MolloM 0.309.0](https://github.com/ChenyanLiao/MolloM/releases/tag/v0.309.0)**
+**[MolloM 0.310.0](https://github.com/ChenyanLiao/MolloM/releases/tag/v0.310.0)**
 
 | 平台 / Platform | 下载 / Download | 验收状态 / Status |
 | --- | --- | --- |
-| **macOS · Apple Silicon** | [DMG](https://github.com/ChenyanLiao/MolloM/releases/download/v0.309.0/MolloM_0.309.0_macOS_arm64.dmg) | 正式版，已签名并公证 / Stable, signed and notarized |
-| **macOS · Intel** | [DMG](https://github.com/ChenyanLiao/MolloM/releases/download/v0.309.0/MolloM_0.309.0_macOS_x64_Preview.dmg) | 已公证的预览，Intel 真机待验 / Notarized preview, physical Intel Mac testing pending |
-| **Windows · x64** | [EXE](https://github.com/ChenyanLiao/MolloM/releases/download/v0.309.0/MolloM_0.309.0_Windows_x64_Preview_Setup.exe) | 未签名预览，真机待验 / Unsigned preview, physical PC testing pending |
-| **Linux · x64** | [AppImage](https://github.com/ChenyanLiao/MolloM/releases/download/v0.309.0/MolloM_0.309.0_Linux_x64_Preview.AppImage) · [DEB](https://github.com/ChenyanLiao/MolloM/releases/download/v0.309.0/MolloM_0.309.0_Linux_x64_Preview.deb) | 预览，桌面待验 / Preview, Linux desktop testing pending |
+| **macOS · Apple Silicon** | [DMG](https://github.com/ChenyanLiao/MolloM/releases/download/v0.310.0/MolloM_0.310.0_macOS_arm64.dmg) | 正式版，已签名并公证 / Stable, signed and notarized |
+| **macOS · Intel** | [DMG](https://github.com/ChenyanLiao/MolloM/releases/download/v0.310.0/MolloM_0.310.0_macOS_x64_Preview.dmg) | 已公证的预览，Intel 真机待验 / Notarized preview, physical Intel Mac testing pending |
+| **Windows · x64** | [EXE](https://github.com/ChenyanLiao/MolloM/releases/download/v0.310.0/MolloM_0.310.0_Windows_x64_Preview_Setup.exe) | 未签名预览，真机待验 / Unsigned preview, physical PC testing pending |
+| **Linux · x64** | [AppImage](https://github.com/ChenyanLiao/MolloM/releases/download/v0.310.0/MolloM_0.310.0_Linux_x64_Preview.AppImage) · [DEB](https://github.com/ChenyanLiao/MolloM/releases/download/v0.310.0/MolloM_0.310.0_Linux_x64_Preview.deb) | 预览，桌面待验 / Preview, Linux desktop testing pending |
 
 Apple Silicon 正式版需要 macOS 14 或更新版本。Intel 预览已用 Rosetta 验证启动。Linux 两种预览包已在原生 x64 上验证内置运行环境。
 
@@ -41,7 +41,7 @@ Apple silicon requires macOS 14 or later. The Intel preview launched under Roset
 2. **连接计算环境 / Set up the compute target.** 在「计算环境与软件中心」选择本机或 SSH，检查所需计算程序和可用资源。 / In Compute Environment & Software Center, choose local or SSH and check your tools and resources.
 3. **从小项目开始 / Start small.** 先用一个受体和少量配体验证设置、日志和结果；已有轨迹可直接进入分析。 / Verify settings, logs and results with a small docking project, or open an existing trajectory for analysis.
 
-**Apple Silicon 0.308.1 → 0.309.0** · 在「设置 → 关于」检查更新，下载并验签后手动替换应用，再重新打开。 / Check for updates in **Settings → About**, then replace and reopen the app after verification. The isolated public upgrade restored the project, task, saved draft and logs.
+**Apple Silicon 0.309.0 → 0.310.0** · 在「设置 → 关于」检查更新，下载并验签后手动替换应用，再重新打开。 / Check for updates in **Settings → About**, then replace and reopen the app after verification. The isolated update test restored the project, task, saved draft and logs.
 
 ## 工作流 / Workflows
 
