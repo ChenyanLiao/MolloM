@@ -20,22 +20,22 @@ MolloM brings structure preparation, local and SSH jobs, candidate screening and
 
 ## 下载 / Download
 
-**[MolloM 0.311.0](https://github.com/ChenyanLiao/MolloM/releases/tag/v0.311.0)**
+**[MolloM 0.312.0 · Mac Apple Silicon](https://github.com/ChenyanLiao/MolloM/releases/tag/v0.312.0)** · [0.311.0 平台预览 / Platform previews](https://github.com/ChenyanLiao/MolloM/releases/tag/v0.311.0)
 
 | 平台 / Platform | 下载 / Download | 验收状态 / Status |
 | --- | --- | --- |
-| **macOS · Apple Silicon** | [DMG](https://github.com/ChenyanLiao/MolloM/releases/download/v0.311.0/MolloM_0.311.0_macOS_arm64.dmg) | 正式版，已签名并公证 / Stable, signed and notarized |
-| **macOS · Intel** | [DMG](https://github.com/ChenyanLiao/MolloM/releases/download/v0.311.0/MolloM_0.311.0_macOS_x64_Preview.dmg) | 已公证的预览，Intel 真机待验 / Notarized preview, physical Intel Mac testing pending |
-| **Windows · x64** | [EXE](https://github.com/ChenyanLiao/MolloM/releases/download/v0.311.0/MolloM_0.311.0_Windows_x64_Preview_Setup.exe) | 未签名预览，真机待验 / Unsigned preview, physical PC testing pending |
-| **Linux · x64** | [AppImage](https://github.com/ChenyanLiao/MolloM/releases/download/v0.311.0/MolloM_0.311.0_Linux_x64_Preview.AppImage) · [DEB](https://github.com/ChenyanLiao/MolloM/releases/download/v0.311.0/MolloM_0.311.0_Linux_x64_Preview.deb) | 预览，桌面待验 / Preview, Linux desktop testing pending |
+| **macOS · Apple Silicon** | [0.312.0 DMG](https://github.com/ChenyanLiao/MolloM/releases/download/v0.312.0/MolloM_0.312.0_macOS_arm64.dmg) | 正式版，已签名并公证 / Stable, signed and notarized |
+| **macOS · Intel** | [0.311.0 DMG](https://github.com/ChenyanLiao/MolloM/releases/download/v0.311.0/MolloM_0.311.0_macOS_x64_Preview.dmg) | 已公证的预览，Intel 真机待验 / Notarized preview, physical Intel Mac testing pending |
+| **Windows · x64** | [0.311.0 EXE](https://github.com/ChenyanLiao/MolloM/releases/download/v0.311.0/MolloM_0.311.0_Windows_x64_Preview_Setup.exe) | 未签名预览，真机待验 / Unsigned preview, physical PC testing pending |
+| **Linux · x64** | [0.311.0 AppImage](https://github.com/ChenyanLiao/MolloM/releases/download/v0.311.0/MolloM_0.311.0_Linux_x64_Preview.AppImage) · [0.311.0 DEB](https://github.com/ChenyanLiao/MolloM/releases/download/v0.311.0/MolloM_0.311.0_Linux_x64_Preview.deb) | 预览，桌面待验 / Preview, Linux desktop testing pending |
 
 Apple Silicon 正式版需要 macOS 14 或更新版本。Intel 预览已用 Rosetta 验证启动。Linux 两种预览包均已核对包内版本与 x64 架构。
 
 Apple silicon requires macOS 14 or later. The Intel preview launched under Rosetta. The version and x64 architecture were verified in both Linux packages.
 
-在「设置 → 账号与设备」用已核验的邮箱登录 MolloM，无需填写服务地址。登录后可查看邮箱和核验状态。退出后重新打开应用仍保持未登录。自建服务地址可在高级设置中填写。
+Apple Silicon 0.312.0 会区分 GNINA 选项检查超时和缺少选项。可直接重试所选构象，并按原编号续做远端配对导出。膜体系向导保留计算目标，支持复核建议的原子组。账号页可查看 Free/Pro 权益。
 
-Sign in with your verified email in Settings → Account and devices. The official service is selected by default. Your email and verification status appear after sign-in. Signing out persists when you reopen MolloM. Advanced settings let you enter a self-hosted service address.
+On Apple silicon, 0.312.0 distinguishes GNINA help timeouts from missing options. Retry a failed pose read or resume a paired remote export by its original ID. The membrane workflow retains the compute target and lets you review suggested atom groups. Account settings show your Free/Pro entitlement.
 
 <a id="quick-start"></a>
 
