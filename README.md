@@ -33,9 +33,9 @@ Apple Silicon 正式版需要 macOS 14 或更新版本。Intel 预览已用 Rose
 
 Apple silicon requires macOS 14 or later. The Intel preview launched under Rosetta. The version and x64 architecture were verified in both Linux packages.
 
-Apple Silicon 0.312.0 会区分 GNINA 选项检查超时和缺少选项。可直接重试所选构象，并按原编号续做远端配对导出。膜体系向导保留计算目标，支持复核建议的原子组。账号页可查看 Free/Pro 权益。
+Apple Silicon 0.312.0 会区分 GNINA 选项检查超时和缺少选项。可直接重试所选构象，并按原编号续做远端配对导出。膜体系向导保留计算目标，支持复核建议的原子组。账号服务支持时，账号页可只读查看 Free/Pro 权益，接口不可用时显示未知。
 
-On Apple silicon, 0.312.0 distinguishes GNINA help timeouts from missing options. Retry a failed pose read or resume a paired remote export by its original ID. The membrane workflow retains the compute target and lets you review suggested atom groups. Account settings show your Free/Pro entitlement.
+On Apple silicon, 0.312.0 distinguishes GNINA help timeouts from missing options. Retry a failed pose read or resume a paired remote export by its original ID. The membrane workflow retains the compute target and lets you review suggested atom groups. Account settings show your Free/Pro entitlement when supported by your account service. An unavailable endpoint leaves the status unknown.
 
 <a id="quick-start"></a>
 
